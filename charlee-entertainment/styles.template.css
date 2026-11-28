@@ -225,6 +225,11 @@ main { max-width: 1080px; margin: 0 auto; padding: 0 20px 40px; }
   flex-shrink: 0;
 }
 
+.video-frame-vertical {
+  max-width: 300px;
+  aspect-ratio: 9 / 16;
+}
+
 .video-frame iframe {
   position: absolute;
   inset: 0;
